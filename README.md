@@ -1,4 +1,5 @@
 <h1 align="center">Assalamu Alaikum, I’m Fahima Islam 👋</h1>
+<h3 align="center">Research Assistant @ Elite Research Lab • CSE Graduate, AIUB'26</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=Trustworthy+Healthcare+AI+Researcher;Vision-Language+Models+%26+LLMs;Fighting+Hallucination+in+Medical+VLMs;Medical+Image+Analysis;Best+Thesis+Poster+Award+%F0%9F%8F%86;Seeking+PhD+%E2%80%94+Fall+2028" alt="Typing SVG" />
@@ -24,6 +25,16 @@
   <img src="https://img.shields.io/badge/Explainable%20AI-FF8C00?style=for-the-badge" alt="XAI" />
   <img src="https://img.shields.io/badge/Dataset%20Auditing-32CD32?style=for-the-badge" alt="Dataset Auditing" />
 </p>
+
+## 🏅 Highlights
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🏆%20Best%20Thesis%20Poster-AI%2FML%20in%20Medical%20Imaging-FFD700?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Accepted%20Papers-7-DC143C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Under%20Review-3-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Presented-SPICSCON%20%7C%20ICETOL%20Bremen-1E90FF?style=for-the-badge" />
+</p>
+
 ## 🔬 Research & Repositories
 
 ### 🩺 Vision-Language Models
@@ -84,9 +95,6 @@
 </p>
 
 ## 📈 GitHub Stats
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fahimaislam2022&theme=radical" alt="Profile summary" />
-</p>
 <p align="center">
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahimaislam2022&theme=radical" alt="Repos per language" />
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahimaislam2022&theme=radical" alt="Most commit language" />
