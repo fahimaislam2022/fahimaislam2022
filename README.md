@@ -24,16 +24,6 @@
   <img src="https://img.shields.io/badge/Explainable%20AI-FF8C00?style=for-the-badge" alt="XAI" />
   <img src="https://img.shields.io/badge/Dataset%20Auditing-32CD32?style=for-the-badge" alt="Dataset Auditing" />
 </p>
-
-## 🏅 Highlights
-
-<p align="center">
-  <img src="https://img.shields.io/badge/🏆%20Best%20Thesis%20Poster-AI%2FML%20in%20Medical%20Imaging-FFD700?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Accepted%20Papers-7-DC143C?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Under%20Review-3-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Presented-SPICSCON%20%7C%20ICETOL%20Bremen-1E90FF?style=for-the-badge" />
-</p>
-
 ## 🔬 Research & Repositories
 
 ### 🩺 Vision-Language Models
