@@ -1,9 +1,4 @@
-## 📈 GitHub Stats
 
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fahimaislam2022&theme=radical&hide_border=true" alt="Streak" />
-</p>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-activity-dark.svg" />
@@ -106,7 +101,12 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,php,html,css,react,mysql,git,github,linux,figma" alt="Software skills" />
 </p>
 
+## 📈 GitHub Stats
 
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=fahimaislam2022&theme=radical&hide_border=true" alt="Streak" />
+</p>
 
 <p align="center">
   <i>✨ Building medical AI that clinicians can trust.</i>
