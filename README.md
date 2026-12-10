@@ -1,5 +1,24 @@
-<h1 align="center">Assalamu Alaikum, I’m Fahima Islam 👋</h1>
+## 📈 GitHub Stats
 
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=fahimaislam2022&theme=radical&hide_border=true" alt="Streak" />
+</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-activity-dark.svg" />
+    <img alt="Weekly contributions chart" src="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-activity.svg" />
+  </picture>
+</p>
+
+## 🩺 VLM Grounding My Year
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-grid-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-grid.svg" />
+    <img alt="A VLM grounding my contribution graph: hallucinated tokens are suppressed, real contributions light up" src="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-grid.svg" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=Trustworthy+Healthcare+AI+Researcher;Vision-Language+Models+%26+LLMs;Fighting+Hallucination+in+Medical+VLMs;Medical+Image+Analysis;Best+Thesis+Poster+Award+%F0%9F%8F%86;Seeking+PhD+%E2%80%94+Fall+2028" alt="Typing SVG" />
@@ -87,27 +106,7 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,php,html,css,react,mysql,git,github,linux,figma" alt="Software skills" />
 </p>
 
-## 📈 GitHub Stats
 
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=fahimaislam2022&theme=radical&hide_border=true" alt="Streak" />
-</p>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-activity-dark.svg" />
-    <img alt="Weekly contributions chart" src="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-activity.svg" />
-  </picture>
-</p>
-
-## 🩺 VLM Grounding My Year
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-grid-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-grid.svg" />
-    <img alt="A VLM grounding my contribution graph: hallucinated tokens are suppressed, real contributions light up" src="https://raw.githubusercontent.com/fahimaislam2022/fahimaislam2022/output/vlm-grid.svg" />
-  </picture>
-</p>
 
 <p align="center">
   <i>✨ Building medical AI that clinicians can trust.</i>
