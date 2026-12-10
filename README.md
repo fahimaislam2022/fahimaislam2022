@@ -1,5 +1,4 @@
 <h1 align="center">Assalamu Alaikum, I’m Fahima Islam 👋</h1>
-<h3 align="center">Research Assistant @ Elite Research Lab • CSE Graduate, AIUB'26</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=FF69B4&center=true&vCenter=true&width=700&lines=Trustworthy+Healthcare+AI+Researcher;Vision-Language+Models+%26+LLMs;Fighting+Hallucination+in+Medical+VLMs;Medical+Image+Analysis;Best+Thesis+Poster+Award+%F0%9F%8F%86;Seeking+PhD+%E2%80%94+Fall+2028" alt="Typing SVG" />
