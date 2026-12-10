@@ -88,11 +88,7 @@
 </p>
 
 ## 📈 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=fahimaislam2022&theme=radical" alt="Repos per language" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=fahimaislam2022&theme=radical" alt="Most commit language" />
-  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=fahimaislam2022&theme=radical&utcOffset=6" alt="Productive time" />
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=fahimaislam2022&theme=radical&hide_border=true" alt="Streak" />
