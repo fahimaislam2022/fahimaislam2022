@@ -12,7 +12,7 @@ from datetime import date
 USER = sys.argv[1] if len(sys.argv) > 1 else "fahimaislam2022"
 OUT = sys.argv[2] if len(sys.argv) > 2 else "dist"
 
-QUERY = """query($login:String!){user(login:$login){contributionsCollection{
+QUERY = """query($login:String!){user(login:$login){name createdAt repositories(privacy:PUBLIC,ownerAffiliations:OWNER){totalCount} contributionsCollection{
 contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}"""
 
 
@@ -22,13 +22,15 @@ def fetch(user):
         random.seed(1)
         weeks = [[{"date": "2026-01-01", "contributionCount": random.choice([0, 0, 0, 1, 3, 6, 12])}
                   for _ in range(7)] for _ in range(53)]
-        return sum(d["contributionCount"] for w in weeks for d in w), weeks
+        return sum(d["contributionCount"] for w in weeks for d in w), weeks, {"name": "Fahima Islam", "createdAt": "2023-06-01T00:00:00Z", "repos": 33}
     req = urllib.request.Request(
         "https://api.github.com/graphql",
         data=json.dumps({"query": QUERY, "variables": {"login": user}}).encode(),
         headers={"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}", "Content-Type": "application/json"})
-    cal = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]["contributionCalendar"]
-    return cal["totalContributions"], [w["contributionDays"] for w in cal["weeks"]]
+    u = json.load(urllib.request.urlopen(req))["data"]["user"]
+    cal = u["contributionsCollection"]["contributionCalendar"]
+    meta = {"name": (u["name"].title() if u["name"] and u["name"].isupper() else u["name"]) or user, "createdAt": u["createdAt"], "repos": u["repositories"]["totalCount"]}
+    return cal["totalContributions"], [w["contributionDays"] for w in cal["weeks"]], meta
 
 
 def stats(weeks):
@@ -116,11 +118,11 @@ text{{font-family:'Fira Code',ui-monospace,Consolas,monospace;fill:{C['fg']}}}
 </svg>"""
 
 
-def activity(weeks, dark=True):
+def activity(weeks, dark=True, total=0, meta=None):
     """Weekly contributions drawn as a 'tokens per week' area chart."""
     fg, dim, bg, line = ("#e6edf3", "#7d8590", "#0d1117", "#ff69b4") if dark else ("#1f2328", "#59636e", "#ffffff", "#c2185b")
     vals = [sum(d["contributionCount"] for d in w) for w in weeks]
-    W, H, l, r, t, b = 840, 220, 44, 20, 46, 34
+    W, H, l, r, t, b = 840, 240, 330, 20, 50, 34
     mx = max(vals) or 1
     xs = [l + i * (W - l - r) / max(len(vals) - 1, 1) for i in range(len(vals))]
     ys = [H - b - v / mx * (H - t - b) for v in vals]
@@ -142,8 +144,15 @@ def activity(weeks, dark=True):
 .ar{{opacity:0;animation:fade 1s 2.2s forwards}}
 @keyframes draw{{to{{stroke-dashoffset:0}}}}@keyframes fade{{to{{opacity:.25}}}}</style>
 <rect width="100%" height="100%" rx="10" fill="{bg}"/>
-<text x="{l}" y="26" font-size="14" font-weight="600">📈 Tokens generated per week</text>
-<text x="{W-r}" y="26" font-size="11" text-anchor="end" class="dim">peak: {vals[peak]} in one week</text>
+<text x="24" y="40" font-size="20" font-weight="700" fill="{line}" style="fill:{line}">{meta["name"]}</text>
+<text x="24" y="62" font-size="11" class="dim">@{USER}</text>
+<text x="24" y="104" font-size="13">🔢 {total} contributions this year</text>
+<text x="24" y="132" font-size="13">📦 {meta["repos"]} public repos</text>
+<text x="24" y="160" font-size="13">🗓️ on GitHub since {meta["createdAt"][:4]}</text>
+<text x="24" y="188" font-size="13">🎓 AIUB, Bangladesh</text>
+<line x1="300" x2="300" y1="24" y2="{H-24}" stroke="{dim}" stroke-opacity=".3"/>
+<text x="{l}" y="30" font-size="13" font-weight="600">📈 Tokens generated per week</text>
+<text x="{W-r}" y="30" font-size="11" text-anchor="end" class="dim">peak: {vals[peak]}/week</text>
 {grid}{''.join(months)}
 <polygon class="ar" points="{area}" fill="{line}"/>
 <polyline class="ln" points="{pts}" fill="none" stroke="{line}" stroke-width="2.2" stroke-linejoin="round"/>
@@ -153,12 +162,12 @@ def activity(weeks, dark=True):
 
 
 if __name__ == "__main__":
-    total, weeks = fetch(USER)
+    total, weeks, meta = fetch(USER)
     os.makedirs(OUT, exist_ok=True)
     for dark, name in [(True, "vlm-grid-dark.svg"), (False, "vlm-grid.svg")]:
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
             f.write(build(total, weeks, dark))
     for dark, name in [(True, "vlm-activity-dark.svg"), (False, "vlm-activity.svg")]:
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
-            f.write(activity(weeks, dark))
+            f.write(activity(weeks, dark, total, meta))
     print("wrote", OUT)
