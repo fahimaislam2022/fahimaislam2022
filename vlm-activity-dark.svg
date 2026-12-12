@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240">
+<style>text{font-family:'Fira Code',ui-monospace,Consolas,monospace;fill:#e6edf3}.dim{fill:#7d8590}
+.ln{stroke-dasharray:3000;stroke-dashoffset:3000;animation:draw 3s ease-out forwards}
+.ar{opacity:0;animation:fade 1s 2.2s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes fade{to{opacity:.25}}</style>
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<text x="24" y="40" font-size="20" font-weight="700" fill="#ff69b4" style="fill:#ff69b4">Fahima Islam</text>
+<text x="24" y="62" font-size="11" class="dim">@fahimaislam2022</text>
+<text x="24" y="104" font-size="13">🔢 442 contributions this year</text>
+<text x="24" y="132" font-size="13">📦 33 public repos</text>
+<text x="24" y="160" font-size="13">🗓️ on GitHub since 2023</text>
+<text x="24" y="188" font-size="13">🎓 AIUB, Bangladesh</text>
+<line x1="300" x2="300" y1="24" y2="216" stroke="#7d8590" stroke-opacity=".3"/>
+<text x="330" y="30" font-size="13" font-weight="600">📈 Tokens generated per week</text>
+<text x="820" y="30" font-size="11" text-anchor="end" class="dim">peak: 114/week</text>
+<line x1="330" x2="820" y1="206.0" y2="206.0" stroke="#7d8590" stroke-opacity=".25"/><text x="322" y="210.0" font-size="10" text-anchor="end" class="dim">0</text><line x1="330" x2="820" y1="167.0" y2="167.0" stroke="#7d8590" stroke-opacity=".25"/><text x="322" y="171.0" font-size="10" text-anchor="end" class="dim">28</text><line x1="330" x2="820" y1="128.0" y2="128.0" stroke="#7d8590" stroke-opacity=".25"/><text x="322" y="132.0" font-size="10" text-anchor="end" class="dim">57</text><line x1="330" x2="820" y1="89.0" y2="89.0" stroke="#7d8590" stroke-opacity=".25"/><text x="322" y="93.0" font-size="10" text-anchor="end" class="dim">86</text><line x1="330" x2="820" y1="50.0" y2="50.0" stroke="#7d8590" stroke-opacity=".25"/><text x="322" y="54.0" font-size="10" text-anchor="end" class="dim">114</text><text x="330.0" y="224" font-size="10" class="dim">Dec</text><text x="367.7" y="224" font-size="10" class="dim">Jan</text><text x="405.4" y="224" font-size="10" class="dim">Feb</text><text x="443.1" y="224" font-size="10" class="dim">Mar</text><text x="490.2" y="224" font-size="10" class="dim">Apr</text><text x="527.9" y="224" font-size="10" class="dim">May</text><text x="575.0" y="224" font-size="10" class="dim">Jun</text><text x="612.7" y="224" font-size="10" class="dim">Jul</text><text x="650.4" y="224" font-size="10" class="dim">Aug</text><text x="697.5" y="224" font-size="10" class="dim">Sep</text><text x="735.2" y="224" font-size="10" class="dim">Oct</text><text x="772.9" y="224" font-size="10" class="dim">Nov</text><text x="820.0" y="224" font-size="10" class="dim">Dec</text>
+<polygon class="ar" points="330,206 330.0,189.6 339.4,188.2 348.8,206.0 358.3,50.0 367.7,186.8 377.1,103.4 386.5,188.2 396.0,185.5 405.4,206.0 414.8,206.0 424.2,206.0 433.7,206.0 443.1,206.0 452.5,201.9 461.9,206.0 471.3,206.0 480.8,106.1 490.2,201.9 499.6,206.0 509.0,206.0 518.5,206.0 527.9,206.0 537.3,206.0 546.7,206.0 556.2,206.0 565.6,206.0 575.0,206.0 584.4,206.0 593.8,189.6 603.3,206.0 612.7,206.0 622.1,206.0 631.5,206.0 641.0,173.2 650.4,190.9 659.8,204.6 669.2,206.0 678.7,199.2 688.1,206.0 697.5,206.0 706.9,206.0 716.3,188.2 725.8,206.0 735.2,206.0 744.6,206.0 754.0,206.0 763.5,206.0 772.9,206.0 782.3,206.0 791.7,206.0 801.2,206.0 810.6,196.4 820.0,159.5 820.0,206" fill="#ff69b4"/>
+<polyline class="ln" points="330.0,189.6 339.4,188.2 348.8,206.0 358.3,50.0 367.7,186.8 377.1,103.4 386.5,188.2 396.0,185.5 405.4,206.0 414.8,206.0 424.2,206.0 433.7,206.0 443.1,206.0 452.5,201.9 461.9,206.0 471.3,206.0 480.8,106.1 490.2,201.9 499.6,206.0 509.0,206.0 518.5,206.0 527.9,206.0 537.3,206.0 546.7,206.0 556.2,206.0 565.6,206.0 575.0,206.0 584.4,206.0 593.8,189.6 603.3,206.0 612.7,206.0 622.1,206.0 631.5,206.0 641.0,173.2 650.4,190.9 659.8,204.6 669.2,206.0 678.7,199.2 688.1,206.0 697.5,206.0 706.9,206.0 716.3,188.2 725.8,206.0 735.2,206.0 744.6,206.0 754.0,206.0 763.5,206.0 772.9,206.0 782.3,206.0 791.7,206.0 801.2,206.0 810.6,196.4 820.0,159.5" fill="none" stroke="#ff69b4" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="358.3" cy="50.0" r="4" fill="#f8d847" class="ar" style="animation-name:pk"/>
+<style>@keyframes pk{to{opacity:1}}</style>
+</svg>
